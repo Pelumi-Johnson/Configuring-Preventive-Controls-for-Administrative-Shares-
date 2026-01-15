@@ -3,7 +3,7 @@
 ![Badge](https://img.shields.io/badge/Network%20Security-Access%20Control%20%7C%20Least%20Privilege-blue?style=for-the-badge)
 
 📄 **Full Lab Report:**  
-👉 [Click here to open the complete lab report](https://github.com/Pelumi-Johnson/Examining-Spyware/blob/main/Examining%20Spyware.pdf)
+👉 [Click here to open the complete lab report](https://github.com/Pelumi-Johnson/Configuring-Preventive-Controls-for-Administrative-Shares-/blob/main/Name_%20Pelumi%20Johnson%20%20%20Date_%20January%2015%2C%202026%20%20%20Institution_%20PerScholas%20%20Lab%20Title_%20Configuring%20Preventive%20Controls%20for%20Administrative%20Shares%20%20%20%20Objective%20%20%20The%20objective%20of%20this%20lab%20was%20to%20configure%20and%20test%20preve.pdf)
 
 ## 📌 Project Overview
 Per Scholas hands-on security lab focused on identifying improper access to sensitive administrative shares and implementing preventive controls. This project demonstrates applying the **principle of least privilege**, correcting excessive permissions, and validating access restrictions through real-world testing.
